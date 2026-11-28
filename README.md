@@ -71,7 +71,7 @@ The application strictly implements all requirements specified in the project sp
 ### 1. Prerequisites & Directory Setup
 Set the working directory to:
 ```bash
-cd "C:\Users\Shanthini\.gemini\antigravity\scratch\multi_agent_system"
+cd "C:\Users\Shanthini\scratch\multi_agent_system"
 ```
 
 ### 2. Install Dependencies
